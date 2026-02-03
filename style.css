@@ -1,0 +1,157 @@
+body{
+    margin: 0;
+    padding: 0;
+    background-color: #151515;
+}
+
+.title{
+    display: flex;
+    justify-content: center;
+    color: #fff;
+    font-size: 30px;
+}
+
+.title2{
+    display: flex;
+    justify-content: center;
+    color: #fff;
+    letter-spacing: 7px;
+}
+
+.button1{
+    width: 110px;
+    height: 40px;
+    background-color: rgb(41, 41, 249);
+    margin-left: 20px;
+    border-radius: 10px;
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    border: none;
+    font-size: 25px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+.button2{
+    width: 110px;
+    height: 40px;
+    background-color: black;
+    margin-left: 20px;
+    border-radius: 10px;
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+
+.button3{
+    width: 500px;
+    height: 100px;
+    background-color: yellow;
+    margin-left: 20px;
+    border-radius: 10px;
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 60px;
+    font-weight: bold;
+}
+
+.correct-button{
+    display: flex;
+    justify-content: center;
+    margin-top: 30px;
+    
+}
+
+.main-button{
+    display: flex;
+    justify-content: center; 
+}
+
+.cube1{
+    width: 180px;
+    height: 180px;
+    background-color: #fff;
+    border-radius: 10px;
+    margin: 10px;
+}
+
+.cube2{
+    width: 180px;
+    height: 180px;
+    background-color: #fff;
+    border-radius: 10px;
+    margin: 10px;
+   
+}
+
+.cube-card1{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-top: 5%;
+    cursor: pointer;
+}
+
+.cube-card2{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    cursor: pointer;
+}
+
+
+.main-button1{
+    width: 110px;
+    height: 40px;
+    background-color: grey;
+    color: #fff;
+    font-size: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 30px;
+    cursor: pointer;
+}
+
+.main-button2{
+    width: 110px;
+    height: 40px;
+    background-color: grey;
+    color: #fff;
+    font-size: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 30px;
+    cursor: pointer;
+}
+
+.method-button{
+    display: flex;
+    justify-content: center;
+    margin-top: 10px;
+    margin-bottom: 20px;
+    
+}
+
+.button4{
+    width: 110px;
+    height: 40px;
+    background-color: burlywood;
+    margin-left: 20px;
+    border-radius: 10px;
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    border: none;
+    font-size: 20px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
